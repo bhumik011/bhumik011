@@ -14,10 +14,9 @@ Hi, I’m Bhumik Saini👋
 - Data Structures and Algorithms
 - Machine Learning (upcoming)
 
-## Projects
-- Project 1
-- Project 2
+
 
 ## Connect With Me
-- LinkedIn: Your LinkedIn URL
+- LinkedIn: https://www.linkedin.com/in/bhumiksaini/
+- Xtwitter: https://x.com/bhumik_saini011
 - Portfolio: Coming Soon
