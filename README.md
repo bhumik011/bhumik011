@@ -1,16 +1,23 @@
-## Hi there 👋
+Hi, I’m Bhumik Saini👋
 
-<!--
-**bhumik011/bhumik011** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 CSE (AI & ML) Student
 
-Here are some ideas to get you started:
+## About Me
+- Learning Python and programming fundamentals.
+- Interested in Artificial Intelligence and ML.
+- Exploring Software Development and Data Science.
+- Building practical projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Python
+- Git & GitHub
+- Data Structures and Algorithms
+- Machine Learning (upcoming)
+
+## Projects
+- Project 1
+- Project 2
+
+## Connect With Me
+- LinkedIn: Your LinkedIn URL
+- Portfolio: Coming Soon
