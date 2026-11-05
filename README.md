@@ -1,22 +1,37 @@
-Hi, I’m Bhumik Saini👋
 
-🎓 CSE (AI & ML) Student
+# Hey, I'm Bhumik Saini 👋
 
-## About Me
-- Learning Python and programming fundamentals.
-- Interested in Artificial Intelligence and ML.
-- Exploring Software Development and Data Science.
-- Building practical projects.
+### CSE (Artificial Intelligence & Machine Learning) Student 🚀
 
-## Currently Learning
+I'm an engineering student interested in technology, problem-solving, and building practical applications.
+
+## 👨‍💻 About Me
+
+- 🎓 Pursuing Computer Science Engineering (AI & ML)
+- 🌱 Currently learning Python and programming fundamentals
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 💡 Exploring Software Development and Data Science
+- 🔨 Learning by building real-world projects
+- 🎯 Working towards becoming an industry-ready developer
+
+## 📚 Currently Learning
+
 - Python
-- Git & GitHub
+- Programming Logic & Problem Solving
+- Git and GitHub
 - Data Structures and Algorithms
-- Machine Learning (upcoming)
+- Artificial Intelligence & Machine Learning
 
+## 🚀 Projects
 
+*More projects coming soon!*
 
-## Connect With Me
-- LinkedIn: https://www.linkedin.com/in/bhumiksaini/
-- Xtwitter: https://x.com/bhumik_saini011
-- Portfolio: Coming Soon
+## 🤝 Connect With Me
+
+- 💼 LinkedIn: https://www.linkedin.com/in/bhumiksaini
+- 🐦 X: https://x.com/bhumik_saini011
+- 🧑‍💻 GitHub: https://github.com/bhumik011
+
+---
+
+⭐ *Learning, building, improving — one project at a time.*
