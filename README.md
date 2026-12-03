@@ -1,4 +1,3 @@
-
 # Hey, I'm Bhumik Saini 👋
 
 ### CSE (Artificial Intelligence & Machine Learning) Student 🚀
